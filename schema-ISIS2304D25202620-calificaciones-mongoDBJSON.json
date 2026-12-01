@@ -1,0 +1,64 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "conductor",
+      "fecha_creacion",
+      "id_viaje",
+      "pasajero",
+      "puntuacion"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "comentario": {
+        "bsonType": "string"
+      },
+      "conductor": {
+        "bsonType": "object",
+        "properties": {
+          "apellido": {
+            "bsonType": "string"
+          },
+          "cedula": {
+            "bsonType": "int"
+          },
+          "nombre": {
+            "bsonType": "string"
+          },
+          "universidad": {
+            "bsonType": "string"
+          }
+        }
+      },
+      "fecha_creacion": {
+        "bsonType": "date"
+      },
+      "id_viaje": {
+        "bsonType": "int"
+      },
+      "pasajero": {
+        "bsonType": "object",
+        "properties": {
+          "apellido": {
+            "bsonType": "string"
+          },
+          "cedula": {
+            "bsonType": "int"
+          },
+          "nombre": {
+            "bsonType": "string"
+          },
+          "universidad": {
+            "bsonType": "string"
+          }
+        }
+      },
+      "puntuacion": {
+        "bsonType": "int"
+      }
+    }
+  }
+}

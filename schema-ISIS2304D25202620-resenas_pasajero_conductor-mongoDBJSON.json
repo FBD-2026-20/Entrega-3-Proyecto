@@ -1,0 +1,118 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "calificacion",
+      "comentario",
+      "conductor",
+      "estado",
+      "fecha_creacion",
+      "id_viaje",
+      "pasajero",
+      "utilidad"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "calificacion": {
+        "bsonType": "int"
+      },
+      "comentario": {
+        "bsonType": "string"
+      },
+      "conductor": {
+        "bsonType": "object",
+        "properties": {
+          "apellido": {
+            "bsonType": "string"
+          },
+          "cedula": {
+            "bsonType": "int"
+          },
+          "nombre": {
+            "bsonType": "string"
+          },
+          "universidad": {
+            "bsonType": "string"
+          },
+          "zona_origen": {
+            "bsonType": "string"
+          }
+        }
+      },
+      "eliminacion": {
+        "bsonType": "object",
+        "properties": {
+          "eliminada_por": {
+            "bsonType": "string"
+          },
+          "fecha_eliminacion": {
+            "bsonType": "date"
+          },
+          "motivo": {
+            "bsonType": "string"
+          }
+        },
+        "required": [
+          "eliminada_por",
+          "fecha_eliminacion"
+        ]
+      },
+      "estado": {
+        "bsonType": "string"
+      },
+      "fecha_creacion": {
+        "bsonType": "date"
+      },
+      "fecha_edicion": {
+        "bsonType": "date"
+      },
+      "id_viaje": {
+        "bsonType": "int"
+      },
+      "pasajero": {
+        "bsonType": "object",
+        "properties": {
+          "apellido": {
+            "bsonType": "string"
+          },
+          "cedula": {
+            "bsonType": "int"
+          },
+          "documento_de_identidad": {
+            "bsonType": "int"
+          },
+          "nombre": {
+            "bsonType": "string"
+          },
+          "universidad": {
+            "bsonType": "string"
+          }
+        }
+      },
+      "respuesta": {
+        "bsonType": "object",
+        "properties": {
+          "fecha_edicion": {
+            "bsonType": "date"
+          },
+          "fecha_respuesta": {
+            "bsonType": "date"
+          },
+          "texto": {
+            "bsonType": "string"
+          }
+        },
+        "required": [
+          "fecha_respuesta",
+          "texto"
+        ]
+      },
+      "utilidad": {
+        "bsonType": "int"
+      }
+    }
+  }
+}
